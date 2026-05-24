@@ -1,0 +1,24 @@
+[project]
+name = "excel-converter-backend"
+version = "0.1.0"
+description = "Excel 转换工具后端"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.34.0",
+    "openpyxl>=3.1.0",
+    "python-multipart>=0.0.18",
+    "pydantic>=2.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.9.0",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
