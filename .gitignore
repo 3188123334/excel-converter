@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# uv
+.python-version
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Excel data (may contain sensitive info)
+data/input/*.xlsx
+data/input/*.xls
+data/output/*.xlsx
+data/output/*.xls
+data/samples/*.xlsx
+data/samples/*.xls
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
