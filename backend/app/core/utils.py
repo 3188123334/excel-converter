@@ -46,9 +46,13 @@ def safe_float(value: object, default: float = 0.0) -> float:
         return default
 
 
-def is_blank(text: str) -> bool:
-    """判断文本是否为空。"""
-    return text is None or text.strip() == ""
+def is_blank(value: object) -> bool:
+    """判断值是否为空。严格区分空值和 0。"""
+    if value is None:
+        return True
+    if isinstance(value, str) and value.strip() == "":
+        return True
+    return False
 
 
 def ensure_dir(path: Path) -> None:

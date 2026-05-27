@@ -13,11 +13,15 @@ SAMPLES_DIR = DATA_DIR / "samples"
 ALLOWED_EXTENSIONS = {".xlsx", ".xls"}
 
 # 输出 sheet 名称
-OUTPUT_SHEET_NAME = "整理"
+OUTPUT_SHEETS = ["part1", "part2", "part3"]
 
-# 原始 Excel 配置
-HEADER_ROW = 6  # 第 6 行是表头
-DATA_START_ROW = 7  # 第 7 行开始是数据
+# 输入 sheet 名称
+INPUT_SHEET_NAME = "初始表"
+
+# 原始 Excel 配置（初始表格式）
+COMPONENT_INFO_ROW = 1  # 第 1 行是构件信息标题
+HEADER_ROW = 2  # 第 2 行是表头
+DATA_START_ROW = 3  # 第 3 行开始是数据
 
 
 def ensure_dirs() -> None:
